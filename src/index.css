@@ -1,0 +1,115 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+/* ──────────────────────────────────────
+   Palette de base
+   principales : #ffe8c9, #a41624
+   secondaires : #ffb564, #d9571d
+   ────────────────────────────────────── */
+
+:root {
+  --background: #fef6ee;
+  --foreground: #3b1018;
+  --card: #ffffff;
+  --card-foreground: #3b1018;
+  --popover: #ffffff;
+  --popover-foreground: #3b1018;
+  --primary: #a41624;
+  --primary-foreground: #fef6ee;
+  --secondary: #d9571d;
+  --secondary-foreground: #ffffff;
+  --accent: #ffb564;
+  --accent-foreground: #3b1018;
+  --muted: #ffe8c9;
+  --muted-foreground: #8b5e3c;
+  --destructive: #911020;
+  --destructive-foreground: #ffffff;
+  --border: #f0d4b8;
+  --input: #f0d4b8;
+  --ring: #a41624;
+  --radius: 0.5rem;
+  --chart-1: #a41624;
+  --chart-2: #d9571d;
+  --chart-3: #ffb564;
+  --chart-4: #c4283a;
+  --chart-5: #8b5e3c;
+}
+
+.dark {
+  --background: #1c1210;
+  --foreground: #f5e6d8;
+  --card: #2a1c18;
+  --card-foreground: #f5e6d8;
+  --popover: #2a1c18;
+  --popover-foreground: #f5e6d8;
+  --primary: #c4283a;
+  --primary-foreground: #fef6ee;
+  --secondary: #e86a2e;
+  --secondary-foreground: #fef6ee;
+  --accent: #ffb564;
+  --accent-foreground: #1c1210;
+  --muted: #3d2a22;
+  --muted-foreground: #b89880;
+  --destructive: #d33a3a;
+  --destructive-foreground: #fef6ee;
+  --border: #4a3228;
+  --input: #4a3228;
+  --ring: #c4283a;
+  --chart-1: #c4283a;
+  --chart-2: #e86a2e;
+  --chart-3: #ffcb85;
+  --chart-4: #e8956a;
+  --chart-5: #b89880;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-logo: 'Leckerli One', cursive;
+}
+
+.scrollbar-hidden {
+  scrollbar-width: none;          /* Firefox */
+  -ms-overflow-style: none;       /* IE / Edge */
+}
+.scrollbar-hidden::-webkit-scrollbar {
+  display: none;                  /* Chrome / Safari */
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  margin: 0;
+}
